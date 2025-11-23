@@ -27,7 +27,7 @@ function done(index){
 </script>
 
 <template>
-  <div class="baiban">
+  <div class="bai">
     <div class="title">李仪明的待做事</div>
 
     <div class="todofrom">
@@ -58,7 +58,7 @@ function done(index){
       rgb(113,65,168), 
       rgb(44,114,251));
   }
-  .baiban{
+  .bai{
     width: 98%;
     height: 500px;
     margin-top: 30px;
